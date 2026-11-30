@@ -1,0 +1,9 @@
+{
+  "name": "SCI-ENG QUEST: Memory Lab (Chapter I)",
+  "short_name": "SciEngQuest",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "Natural Sciences 6 (CLIL) interactive memory adventure game for Prof. Nova."
+}
